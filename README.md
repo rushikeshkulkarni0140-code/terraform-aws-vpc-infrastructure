@@ -150,29 +150,29 @@ The project uses an AWS Security Group to control network traffic.
 
 ## 📸 Project Screenshots
 
-### 1️⃣ 🖥️ VPC Configuration
+### 1️⃣ ⚙️ Terraform Version and Providers
 
-![VPC Configuration](screenshots/01-vpc-created.png)
+![Terraform Version](screenshots/01-terraform-version.png)
 
-### 2️⃣ 🌐 Public Subnet
+### 2️⃣ 📋 Terraform Execution Plan
 
-![Public Subnet](screenshots/02-public-subnet.png)
+![Terraform Plan](screenshots/02-terraform-plan.png)
 
-### 3️⃣ 🔌 Internet Gateway
+### 3️⃣ ✅ Terraform Validation
 
-![Internet Gateway](screenshots/03-internet-gateway.png)
+![Terraform Validate](screenshots/03-terraform-validate.png)
 
-### 4️⃣ 🛣️ Route Table
+### 4️⃣ 📦 Terraform State List
 
-![Route Table](screenshots/04-route-table.png)
+![Terraform State](screenshots/04-terraform-state-list.png)
 
-### 5️⃣ 🛡️ Security Group
+### 5️⃣ 🔐 EC2 SSH Connection
 
-![Security Group](screenshots/05-security-group.png)
+![EC2 SSH Connection](screenshots/05-ec2-ssh-connection.png)
 
-### 6️⃣ 💻 EC2 Instance
+### 6️⃣ 🧹 Terraform Infrastructure Cleanup
 
-![EC2 Instance](screenshots/06-ec2-instance.png)
+![Terraform Destroy](screenshots/06-terraform-destroy.png)
 
 ## 🧹 Cleanup and Resource Management
 
