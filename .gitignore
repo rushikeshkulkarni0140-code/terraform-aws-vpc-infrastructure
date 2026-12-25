@@ -1,0 +1,20 @@
+
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Private SSH keys
+*.pem
+*.key
+
+# Sensitive credentials and variables
+*.tfvars
+
+# Backup files
+*.backup
