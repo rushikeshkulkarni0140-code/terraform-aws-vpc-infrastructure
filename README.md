@@ -189,11 +189,7 @@ Through this project, I learned:
 - Generating SSH keys and connecting to Ubuntu EC2.
 - Managing the Terraform deployment lifecycle.
 
-## 👨‍💻 Author
 
-**Rushikesh**
-
-Cloud Engineering | AWS | Terraform | Linux | DevOps
 
 
 
