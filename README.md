@@ -7,5 +7,200 @@
 ![Windows](https://img.shields.io/badge/Terminal-Windows%20CMD-blue?logo=windows)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+# Provision a VPC on AWS with Terraform
+
+## Project Overview
+
+This project demonstrates how to provision AWS networking infrastructure using **Terraform (Infrastructure as Code)**.
+
+The objective is to create a custom Virtual Private Cloud (VPC), configure a public subnet, establish internet connectivity, configure security rules, and deploy an Ubuntu EC2 instance.
+
+Instead of manually creating resources through the AWS Console, Terraform automates infrastructure provisioning using reusable configuration files.
+
+## Architecture
+
+The following diagram illustrates the AWS infrastructure:
+
+```mermaid
+flowchart TD
+    Internet((Internet))
+    IGW[Internet Gateway]
+
+    subgraph VPC["AWS VPC - 10.0.0.0/16"]
+        subgraph PublicSubnet["Public Subnet - 10.0.1.0/24"]
+            EC2[Ubuntu EC2 Instance]
+            SG[Security Group]
+        end
+        RT[Public Route Table]
+    end
+
+    Internet <--> IGW
+    IGW <--> RT
+    RT <--> PublicSubnet
+    SG --> EC2
+```
+
+## AWS Resources Created
+
+| Resource | Description |
+|---|---|
+| VPC | Custom network with CIDR 10.0.0.0/16 |
+| Public Subnet | Subnet with CIDR 10.0.1.0/24 |
+| Internet Gateway | Provides internet connectivity |
+| Route Table | Routes internet traffic through the IGW |
+| Route Table Association | Associates the public subnet with the route table |
+| Security Group | Controls inbound and outbound traffic |
+| EC2 Instance | Ubuntu virtual server |
+| Key Pair | SSH authentication for EC2 |
+| TLS Private Key | Generates SSH key material |
+
+## Technologies Used
+
+- Amazon Web Services (AWS)
+- Terraform
+- Infrastructure as Code (IaC)
+- AWS CLI
+- Ubuntu Linux
+- SSH
+
+## Prerequisites
+
+Before deploying this project, install:
+
+1. AWS account
+2. AWS CLI
+3. Terraform
+4. Git
+5. SSH client
+
+Configure AWS credentials before running Terraform:
+
+```bash
+aws configure
+```
+
+## Project Deployment
+
+### 1. Initialize Terraform
+
+Downloads the required Terraform providers.
+
+```bash
+terraform init
+```
+
+### 2. Validate Configuration
+
+Checks Terraform configuration for syntax errors.
+
+```bash
+terraform validate
+```
+
+### 3. Preview Infrastructure
+
+Displays the resources Terraform plans to create.
+
+```bash
+terraform plan
+```
+
+### 4. Deploy Infrastructure
+
+Creates the AWS resources.
+
+```bash
+terraform apply
+```
+
+Review the plan and type `yes` when prompted.
+
+### 5. Connect to EC2
+
+Extract the generated private key:
+
+```bash
+terraform output -raw private_key > my-key.pem
+```
+
+Set appropriate key permissions:
+
+```bash
+chmod 400 my-key.pem
+```
+
+Connect to your Ubuntu EC2 instance:
+
+```bash
+ssh -i my-key.pem ubuntu@YOUR_EC2_PUBLIC_IP
+```
+
+Replace `YOUR_EC2_PUBLIC_IP` with the actual public IP address.
+
+## Security Configuration
+
+The project uses an AWS Security Group to control network traffic.
+
+- SSH access uses TCP port 22.
+- Outbound traffic is allowed as configured.
+- SSH access should be restricted to your own public IP address rather than allowing access from everyone.
+- The EC2 instance uses SSH key-based authentication.
+
+**Security Best Practice:** Never upload private SSH keys, AWS credentials, or Terraform state files containing secrets to GitHub.
+
+## Project Screenshots
+
+### 1. VPC Configuration
+
+![VPC Configuration](screenshots/01-vpc-created.png)
+
+### 2. Public Subnet
+
+![Public Subnet](screenshots/02-public-subnet.png)
+
+### 3. Internet Gateway
+
+![Internet Gateway](screenshots/03-internet-gateway.png)
+
+### 4. Route Table
+
+![Route Table](screenshots/04-route-table.png)
+
+### 5. Security Group
+
+![Security Group](screenshots/05-security-group.png)
+
+### 6. EC2 Instance
+
+![EC2 Instance](screenshots/06-ec2-instance.png)
+
+## Cleanup and Resource Management
+
+To avoid unnecessary AWS charges, destroy the infrastructure when it is no longer needed.
+
+```bash
+terraform destroy
+```
+
+Review the resources and type `yes` when prompted.
+
+## Key Learnings
+
+Through this project, I learned:
+
+- Creating AWS infrastructure using Terraform.
+- Understanding VPC and subnet configuration.
+- Configuring Internet Gateways and route tables.
+- Managing network access through Security Groups.
+- Provisioning EC2 instances using Infrastructure as Code.
+- Generating SSH keys and connecting to Ubuntu EC2.
+- Managing the Terraform deployment lifecycle.
+
+## Author
+
+**Rushikesh**
+
+Cloud Engineering | AWS | Terraform | Linux | DevOps
+
 
 
