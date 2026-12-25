@@ -21,24 +21,7 @@ Instead of manually creating resources through the AWS Console, Terraform automa
 
 The following diagram illustrates the AWS infrastructure:
 
-```mermaid
-flowchart TD
-    Internet((Internet))
-    IGW[Internet Gateway]
-
-    subgraph VPC["AWS VPC - 10.0.0.0/16"]
-        subgraph PublicSubnet["Public Subnet - 10.0.1.0/24"]
-            EC2[Ubuntu EC2 Instance]
-            SG[Security Group]
-        end
-        RT[Public Route Table]
-    end
-
-    Internet <--> IGW
-    IGW <--> RT
-    RT <--> PublicSubnet
-    SG --> EC2
-```
+![AWS VPC Architecture](architecture/terraform-aws-vpc-architecture.png)
 
 ## ☁️ AWS Resources Created
 
