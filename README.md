@@ -135,23 +135,23 @@ The project uses an AWS Security Group to control network traffic.
 
 ### 1️⃣ ⚙️ Terraform Version and Providers
 
-![Terraform Version](screenshots/01-terraform-version.png)
+![Terraform Version](screenshots/screenshots-01-terraform-version.png)
 
 ### 2️⃣ 📋 Terraform Execution Plan
 
-![Terraform Plan](screenshots/02-terraform-plan.png)
+![Terraform Plan](screenshots/screenshots-02-terraform-plan.png)
 
 ### 3️⃣ ✅ Terraform Validation
 
-![Terraform Validate](screenshots/03-terraform-validate.png)
+![Terraform Validate](screenshots/screenshots-03-terraform-validate.png)
 
 ### 4️⃣ 📦 Terraform State List
 
-![Terraform State](screenshots/04-terraform-state-list.png)
+![Terraform State](screenshots/screenshots-04-terraform-state-list.png)
 
 ### 5️⃣ 🔐 EC2 SSH Connection
 
-![EC2 SSH Connection](screenshots/05-ec2-ssh-connection.png)
+![EC2 SSH Connection](screenshots/screenshots-05-ec2-ssh-connection.png)
 
 ### 6️⃣ 🧹 Terraform Infrastructure Cleanup
 
