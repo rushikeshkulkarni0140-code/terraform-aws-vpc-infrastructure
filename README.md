@@ -14,10 +14,13 @@
 - **Year:** 2026
 - **Platform:** Amazon Web Services (AWS)
 - **Technology:** Terraform (Infrastructure as Code)
-# Provision a VPC on AWS with Terraform
+
+## 📄 Project Report
+
+[View Project Report PDF](project-report/terraform-aws-vpc-infrastructure-project-report.pdf)
 
 ## 📌 Project Overview
-
+# Provision a VPC on AWS with Terraform
 This project demonstrates how to provision AWS networking infrastructure using **Terraform (Infrastructure as Code)**.
 
 The objective is to create a custom Virtual Private Cloud (VPC), configure a public subnet, establish internet connectivity, configure security rules, and deploy an Ubuntu EC2 instance.
