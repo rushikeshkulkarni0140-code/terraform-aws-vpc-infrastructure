@@ -155,7 +155,7 @@ The project uses an AWS Security Group to control network traffic.
 
 ### 6️⃣ 🧹 Terraform Infrastructure Cleanup
 
-![Terraform Destroy](screenshots/06-terraform-destroy.png)
+![Terraform Destroy](screenshots06-terraform-destroy.png)
 
 ## 🧹 Cleanup and Resource Management
 
