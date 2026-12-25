@@ -21,7 +21,7 @@ Instead of manually creating resources through the AWS Console, Terraform automa
 
 The following diagram illustrates the AWS infrastructure:
 
-![AWS VPC Architecture](architecture/terraform-aws-vpc-architecture.png.png)
+![AWS VPC Architecture](architecture/terraform-aws-vpc-architecture.png)
 
 ## ☁️ AWS Resources Created
 
