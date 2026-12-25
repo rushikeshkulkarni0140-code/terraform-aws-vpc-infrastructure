@@ -7,6 +7,13 @@
 ![Windows](https://img.shields.io/badge/Terminal-Windows%20CMD-blue?logo=windows)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+## 📋 Project Information
+
+- **Project Name:** Terraform AWS VPC Infrastructure
+- **Author:** Rushikesh Kulkarni
+- **Year:** 2026
+- **Platform:** Amazon Web Services (AWS)
+- **Technology:** Terraform (Infrastructure as Code)
 # Provision a VPC on AWS with Terraform
 
 ## 📌 Project Overview
