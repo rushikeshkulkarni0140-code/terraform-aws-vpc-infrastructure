@@ -17,11 +17,11 @@ The objective is to create a custom Virtual Private Cloud (VPC), configure a pub
 
 Instead of manually creating resources through the AWS Console, Terraform automates infrastructure provisioning using reusable configuration files.
 
-## 🏗️ Architecture
+## 🏗️ AWS Architecture Diagram
 
 The following diagram illustrates the AWS infrastructure:
 
-![AWS VPC Architecture](architecture/terraform-aws-vpc-architecture.png) 
+![AWS VPC Architecture](architecture/terraform-aws-vpc-architecture.png.png)
 
 ## ☁️ AWS Resources Created
 
