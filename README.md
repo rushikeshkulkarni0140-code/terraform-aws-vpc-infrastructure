@@ -9,7 +9,7 @@
 
 # Provision a VPC on AWS with Terraform
 
-## Project Overview
+## 📌 Project Overview
 
 This project demonstrates how to provision AWS networking infrastructure using **Terraform (Infrastructure as Code)**.
 
@@ -17,7 +17,7 @@ The objective is to create a custom Virtual Private Cloud (VPC), configure a pub
 
 Instead of manually creating resources through the AWS Console, Terraform automates infrastructure provisioning using reusable configuration files.
 
-## Architecture
+## 🏗️ Architecture
 
 The following diagram illustrates the AWS infrastructure:
 
@@ -40,7 +40,7 @@ flowchart TD
     SG --> EC2
 ```
 
-## AWS Resources Created
+## ☁️ AWS Resources Created
 
 | Resource | Description |
 |---|---|
@@ -54,7 +54,7 @@ flowchart TD
 | Key Pair | SSH authentication for EC2 |
 | TLS Private Key | Generates SSH key material |
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Amazon Web Services (AWS)
 - Terraform
@@ -63,7 +63,7 @@ flowchart TD
 - Ubuntu Linux
 - SSH
 
-## Prerequisites
+## 📋 Prerequisites
 
 Before deploying this project, install:
 
@@ -79,9 +79,9 @@ Configure AWS credentials before running Terraform:
 aws configure
 ```
 
-## Project Deployment
+## ⚙️ Project Deployment
 
-### 1. Initialize Terraform
+### 1️⃣ Initialize Terraform
 
 Downloads the required Terraform providers.
 
@@ -89,7 +89,7 @@ Downloads the required Terraform providers.
 terraform init
 ```
 
-### 2. Validate Configuration
+### 2️⃣ Validate Configuration
 
 Checks Terraform configuration for syntax errors.
 
@@ -97,7 +97,7 @@ Checks Terraform configuration for syntax errors.
 terraform validate
 ```
 
-### 3. Preview Infrastructure
+### 3️⃣ Preview Infrastructure
 
 Displays the resources Terraform plans to create.
 
@@ -105,7 +105,7 @@ Displays the resources Terraform plans to create.
 terraform plan
 ```
 
-### 4. Deploy Infrastructure
+### 4️⃣ Deploy Infrastructure
 
 Creates the AWS resources.
 
@@ -115,7 +115,7 @@ terraform apply
 
 Review the plan and type `yes` when prompted.
 
-### 5. Connect to EC2
+### 5️⃣ Connect to EC2
 
 Extract the generated private key:
 
@@ -137,7 +137,7 @@ ssh -i my-key.pem ubuntu@YOUR_EC2_PUBLIC_IP
 
 Replace `YOUR_EC2_PUBLIC_IP` with the actual public IP address.
 
-## Security Configuration
+## 🔐 Security Configuration
 
 The project uses an AWS Security Group to control network traffic.
 
@@ -148,33 +148,33 @@ The project uses an AWS Security Group to control network traffic.
 
 **Security Best Practice:** Never upload private SSH keys, AWS credentials, or Terraform state files containing secrets to GitHub.
 
-## Project Screenshots
+## 📸 Project Screenshots
 
-### 1. VPC Configuration
+### 1️⃣ 🖥️ VPC Configuration
 
 ![VPC Configuration](screenshots/01-vpc-created.png)
 
-### 2. Public Subnet
+### 2️⃣ 🌐 Public Subnet
 
 ![Public Subnet](screenshots/02-public-subnet.png)
 
-### 3. Internet Gateway
+### 3️⃣ 🔌 Internet Gateway
 
 ![Internet Gateway](screenshots/03-internet-gateway.png)
 
-### 4. Route Table
+### 4️⃣ 🛣️ Route Table
 
 ![Route Table](screenshots/04-route-table.png)
 
-### 5. Security Group
+### 5️⃣ 🛡️ Security Group
 
 ![Security Group](screenshots/05-security-group.png)
 
-### 6. EC2 Instance
+### 6️⃣ 💻 EC2 Instance
 
 ![EC2 Instance](screenshots/06-ec2-instance.png)
 
-## Cleanup and Resource Management
+## 🧹 Cleanup and Resource Management
 
 To avoid unnecessary AWS charges, destroy the infrastructure when it is no longer needed.
 
@@ -184,7 +184,7 @@ terraform destroy
 
 Review the resources and type `yes` when prompted.
 
-## Key Learnings
+## 🎯 Key Learnings
 
 Through this project, I learned:
 
@@ -196,7 +196,7 @@ Through this project, I learned:
 - Generating SSH keys and connecting to Ubuntu EC2.
 - Managing the Terraform deployment lifecycle.
 
-## Author
+## 👨‍💻 Author
 
 **Rushikesh**
 
