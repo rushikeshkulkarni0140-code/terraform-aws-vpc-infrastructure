@@ -17,7 +17,7 @@
 
 ## 📄 Project Report
 
-[View Project Report PDF](project-report/terraform-aws-vpc-infrastructure-project-report.pdf)
+[View Project Report PDF](project-report/terraform-aws-vpc-infrastructure-project-report.pdf.pdf)
 
 ## 📌 Project Overview
 # Provision a VPC on AWS with Terraform
